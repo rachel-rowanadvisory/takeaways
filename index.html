@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 takeaways</title>
+<!-- First look, 21 Dec 2026, Claude (Fable 5.2), from Rachel's own idea the same day: "why dont i do this as my year in review - all the things i said to take away".
+     Every line is hers, word for word, from her chats kept on this computer (Claude Code and Codex) and three already on the Refusals wall. Dates are New Zealand dates.
+     The whole year is drawn. The saved chats on this computer start on 22 September 2026, so nothing before October is punched; lines from the Studio's turned-away register are as quoted there. Named "2026 takeaways" by Rachel, 21 Dec 2026. No names of people or clients.
+     "Get the code" added 28 Dec 2026 at Rachel's word: the code is public at github.com/rachel-rowanadvisory/takeaways. -->
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#0E0E0F;color:#EDEDED;font:13px/1.4 ui-monospace,"SF Mono",Menlo,monospace;overflow:hidden}
+#card{position:fixed;left:50%;top:4vh;transform:translateX(-50%);width:95vw;height:50vh;background:#F2F0EA;color:#0E0E0F;padding:2.6vh 2.4vw;display:flex;flex-direction:column;
+  -webkit-mask:var(--holes);mask:var(--holes)}
+#card h1{display:flex;justify-content:space-between;align-items:baseline;font:900 min(7vw,11vh)/.8 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.06em}
+#card h1 span{font:400 clamp(11px,1.15vw,16px)/1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.02em}
+#grid{flex:1;margin-top:2.2vh;display:grid;grid-auto-flow:column;grid-template-rows:auto repeat(7,1fr);grid-auto-columns:minmax(0,1fr);gap:0;border-top:1.5px solid #0E0E0F}
+.m{min-width:0;font-size:clamp(9px,.85vw,12px);letter-spacing:.12em;text-transform:uppercase;padding:.7vh 0 .5vh .25vw;min-height:3.4vh;white-space:nowrap;overflow:visible}
+.d{position:relative;border-left:1px solid rgba(14,14,15,.16);border-top:1px solid rgba(14,14,15,.16);font-size:0}
+.d.out{border-color:transparent}
+.d.h{cursor:crosshair}
+.ring{position:fixed;border-radius:50%;box-shadow:inset 0 2px 5px rgba(0,0,0,.55),0 1px 0 rgba(255,255,255,.5);pointer-events:none;transition:box-shadow .2s}
+.ring.on{box-shadow:inset 0 0 0 2px #EDEDED,0 0 0 2px #0E0E0F}
+.chad{position:fixed;border-radius:50%;background:#F2F0EA;box-shadow:inset 0 -1px 2px rgba(0,0,0,.35);pointer-events:none;transition:transform 1.2s cubic-bezier(.5,0,.9,.6)}
+#cap{position:fixed;left:6vw;right:6vw;top:58vh;text-align:center}
+#st{position:fixed;left:2.5vw;right:2.5vw;top:74vh;display:flex;justify-content:space-between;gap:2vw}
+#st div{font:900 min(5.4vw,9vh)/.85 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.05em}
+#st small{display:block;margin-top:.9vh;font:400 clamp(10px,1vw,14px)/1.2 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.02em;opacity:.6}
+#cap b{display:block;font-weight:400;font-size:clamp(16px,2vw,30px);line-height:1.15;min-height:2.4em}
+#cap span{opacity:.55}
+#code{position:fixed;right:2.5vw;bottom:1.6vh;z-index:3;background:#0E0E0F;color:#EDEDED;padding:.5em .8em;font-size:clamp(11px,1vw,14px);letter-spacing:.02em;text-decoration:underline;text-underline-offset:.25em}
+#code:hover,#code:focus-visible{background:#EDEDED;color:#0E0E0F}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:700px){
+#card{height:44vh;padding:2vh 3vw}
+#card h1{display:block;font-size:11vw}
+#card h1 span{display:block;margin-top:1.2vh;font-size:11px}
+#cap{top:50vh;left:4vw;right:4vw}
+#cap b{font-size:15px}
+#st{top:66vh;flex-wrap:wrap;gap:2.4vh 0}
+#st div{width:50%;font-size:11vw}
+#st small{font-size:10px;padding-right:3vw}
+}
+</style>
+</head>
+<body>
+<div id="card"><h1>2026 takeaways<span>all the things i said to take away</span></h1><div id="grid"></div></div>
+<p id="cap"><b></b><span></span></p>
+<div id="st"><div>81<small>takeaways</small></div><div>24<small>days I took something away</small></div><div>16<small>times it was explainer words</small></div><div>7<small>on my biggest day, 9 December</small></div></div>
+<a id="code" href="https://github.com/rachel-rowanadvisory/takeaways" target="_top">Get the code</a>
+<script>
+const DAYS=[["2026-10-17", ["Take out all those filler words, like 20 marks and all of that shit.", "Take the whole thing out.", "delete all of that.", "remove all the captions altogether"]], ["2026-10-19", ["Take away all the explainer words", "take out all that info about the people.", "Remove the password. I don't want to have to drag it there again."]], ["2026-11-03", ["We don't need the link to the survey results. We've already got it there.", "Delete all the words around 'which one is right,' etc.", "I think I want to take out the slide that says, 'If you threw out the rulebook, what would it look like?'"]], ["2026-11-20", ["Delete all of that wording."]], ["2026-11-23", ["also remove the titles", "can you remove explainer words."]], ["2026-11-24", ["take out the explainer words on the gates."]], ["2026-11-25", ["Can you just go through and do a copy edit and remove any unnecessary words?", "First of all, take away any explainer words and make it really factual.", "also on the other page delete the working as thing", "Okay, I want to take away the restrictions around the presentation."]], ["2026-11-26", ["okay remove the after the shoot", "I think just fewer instructions and more just the questions I'll be asking him.", "He doesn't need to know the setup."]], ["2026-11-27", ["In terms of the questions, I want you to take away all the explanatory words.", "remove the draft"]], ["2026-11-30", ["And remove the subhead.", "I think we need to remove all the explainer words from it and just make it more of a film.", "Maybe delete the text.", "Remove the last slide.", "The opening: delete the \"held\".", "Can the answers be made clearer here, or shorter, with fewer words?"]], ["2026-12-01", ["And remove the silly activities", "I think, delete that.", "Take away all explainer words.", "Take away the \"at speed.\"", "cut words where you can so its more readable.", "dont make it up and also no explainer words."]], ["2026-12-02", ["Delete that.", "I want to take away explainer words.", "You could take away some of the wording, or they can still be in boxes, but remove the wording.", "delete that and do it"]], ["2026-12-03", ["remove all the past work from the cover"]], ["2026-12-04", ["remove explainer words", "okay, remove all of the explaining words."]], ["2026-12-07", ["Can you delete all of that from the page?", "Delete the aim.", "Delete the airport idea.", "Delete the course ends.", "i think i can cope without the pictures for these ones"]], ["2026-12-09", ["Delete that from where it is.", "Okay, can you cut the text on the market need?", "Take away all the wordy stuff.", "Take out the explainer language.", "okay take out unneccsary explainer words and make this visually interesting.", "We don't need a full stop.", "You don't need to show how it would work for each day, necessarily, I don't think."]], ["2026-12-10", ["Delete all of that, but sorry, we do still want the link.", "Delete that sentence.", "take out the subhead, which is explaining it", "We don't need to have the Notion link there, and we don't need to have the brackets.", "Yeah, I think we can get rid of the \"what leaders have told us,\" etc., part of this."]], ["2026-12-11", ["We don't need section 5.", "You don't need to give me all the answers.", "we dont need to explain what it does yet", "it doesn't need our NZBN on there."]], ["2026-12-12", ["Now, take away all those things about watch and stuff, and I don't like your headline.", "Okay, delete the data, but not the concept."]], ["2026-12-14", ["Can we delete those letters?", "and delete that", "and just thinking no explainer words?", "All the work, we don't need that.", "take out part 2 and take out \"makes the thing\"", "Okay, I think the stuff down the bottom, we don't need \"lately\" anymore."]], ["2026-12-16", ["Can you just cut the words there?", "Remove that."]], ["2026-12-17", ["Delete slide 16.", "Delete that line 3.", "Remove the business from the bottom thing.", "remove the three questions heading and just maybe put \"Today\"."]], ["2026-12-18", ["Can you take away the draft stuff and just put the figures in?"]], ["2026-12-19", ["Also the words we can remove just lets have the calendar for now.", "I dont like after Thursday trash that.", "remove the photo"]]];
+const by=Object.fromEntries(DAYS),grid=document.getElementById('grid'),card=document.getElementById('card'),cap=document.querySelector('#cap b'),when=document.querySelector('#cap span');
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],WEEKS=53,cells=[];
+// Drawn, not recorded (Rachel, 21 Dec 2026: "put some dots in there because, of course, I was refusing stuff... only a few, and there are no examples").
+const GHOST=new Set(['01-22','02-17','03-11','04-02','04-23','05-07','05-26','06-04','06-16','06-30','07-09','07-21','07-30','08-05','08-13','08-20','08-27','09-02','09-08','09-15','09-18','09-24','09-29','10-02','10-07','10-13','10-22','10-28','11-06','11-11','11-17'].map(x=>'2026-'+x));
+for(let w=0;w<WEEKS;w++){const last=new Date(2025,11,29+w*7+6),m=document.createElement('div');m.className='m';
+  m.textContent=(last.getFullYear()===2026&&last.getDate()<=7)?MON[last.getMonth()]:'';grid.append(m);
+  for(let i=0;i<7;i++){const dt=new Date(2025,11,29+w*7+i),k=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+    const c=document.createElement('div');c.className='d'+(dt.getFullYear()===2026?'':' out');grid.append(c);
+    if(by[k]){c.classList.add('h');cells.push({c,k,lines:by[k],label:dt.getDate()+' '+['January','February','March','April','May','June','July','August','September','October','November','December'][dt.getMonth()],i:0,on:false})}
+    else if(GHOST.has(k))cells.push({c,k,lines:[],ghost:true,i:0,on:false})}}
+// a real hole: the card is masked, so the table shows through. The more she took away that day, the bigger the hole.
+let holes=[],rings=[];
+function lay(){const R=card.getBoundingClientRect();rings.forEach(r=>r.remove());rings=[];
+  holes=cells.map(h=>{const r=h.c.getBoundingClientRect(),d=Math.min(r.width,r.height)*(h.ghost?.36:Math.min(.92,.5+.09*h.lines.length));
+    h.x=r.left+r.width/2;h.y=r.top+r.height/2+2;h.d=d;const ring=document.createElement('div');ring.className='ring';
+    Object.assign(ring.style,{left:h.x-d/2+'px',top:h.y-d/2+'px',width:d+'px',height:d+'px',display:h.on?'':'none'});document.body.append(ring);rings.push(ring);h.ring=ring;return h});
+  const g=holes.filter(h=>h.on).map(h=>'radial-gradient(circle at '+(h.x-R.left)+'px '+(h.y-R.top)+'px,transparent '+(h.d/2-.5)+'px,#000 '+(h.d/2+.5)+'px)');
+  card.style.setProperty('--holes',g.length?g.join(','):'none');card.style.webkitMaskComposite='source-in';card.style.maskComposite='intersect'}
+let cur=null,roam;
+function show(h,auto){if(h.ghost)return;if(cur)cur.ring.classList.remove('on');cur=h;h.ring.classList.add('on');cap.textContent='“'+h.lines[h.i%h.lines.length]+'”';when.textContent='Rachel, '+h.label+(h.lines.length>1?' · '+(h.i%h.lines.length+1)+' of '+h.lines.length:'');h.i++}
+function idle(){clearInterval(roam);roam=setInterval(()=>{const on=cells.filter(h=>h.on&&!h.ghost);if(on.length)show(on[Math.floor(Math.random()*on.length)])},2600)}
+cells.forEach(h=>{if(h.ghost)return;h.c.addEventListener('pointerenter',()=>{if(!h.on)return;clearInterval(roam);show(h)});h.c.addEventListener('pointerleave',idle);h.c.addEventListener('click',()=>{if(h.on)show(h)})});
+let n=0,nL=0,nD=0;const S=document.querySelectorAll('#st div'),TOT=[S[0].firstChild.nodeValue,S[1].firstChild.nodeValue];
+function punch(h){h.on=true;lay();show(h);if(!h.ghost){nL+=h.lines.length;nD++;S[0].firstChild.nodeValue=nL;S[1].firstChild.nodeValue=nD}const H=innerHeight;
+  (h.ghost?[0]:h.lines).forEach((_,j)=>{const c=document.createElement('div');c.className='chad';const d=Math.max(7,h.d*.5);
+    Object.assign(c.style,{left:h.x-d/2+'px',top:h.y-d/2+'px',width:d+'px',height:d+'px'});document.body.append(c);const k=n++;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{c.style.transform='translate('+(((k*61)%100)/100*innerWidth*.9+innerWidth*.05-h.x)+'px,'+(H-h.y-d*.7-((k*7)%5)*3)+'px)'}))})}
+addEventListener('resize',lay);
+lay();
+const real=cells.filter(h=>!h.ghost);
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){cells.forEach(h=>{h.on=true});lay();show(real[real.length-1])}
+else{S[0].firstChild.nodeValue=S[1].firstChild.nodeValue=0;let t=1200;const N=cells.length;
+  cells.forEach((h,j)=>{setTimeout(()=>punch(h),t);const u=j/(N-1);t+=1150*Math.pow(1-u,2.2)+110});
+  for(let j=0;j<26;j++){setTimeout(()=>{const h=real[Math.floor(Math.random()*real.length)];show(h)},t);t+=150+j*14}
+  setTimeout(()=>{S[0].firstChild.nodeValue=TOT[0];S[1].firstChild.nodeValue=TOT[1];idle()},t+400)}
+</script>
+</body>
+</html>
