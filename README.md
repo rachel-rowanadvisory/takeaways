@@ -1,4 +1,4 @@
-<a href="https://rowanadvisory.co.nz/read/takeaways/"><img src="picture.svg" width="100%" alt="2026 takeaways"></a>
+<a href="https://rowanadvisory.co.nz/read/takeaways/"><img src="picture.svg" width="100%" alt="Open Takeaways. A calendar of 81 edits Rachel asked for in 2026, with her words below."></a>
 
 # Takeaways
 
@@ -14,6 +14,10 @@ A year, shown by what you took out.
 
 It is one file. Open it in a browser and it runs.
 
+Before publishing, check the title, author, canonical URL, preview image and links. Replace the originals with your own where applicable. Keep the licence notices.
+
 ## Whose it is
 
-The lines in this edition are Rachel McBride's, word for word. The code is yours to use under the MIT licence.
+The lines in this edition are [Rachel McBride](https://github.com/rachel-rowanadvisory)’s, word for word. The code is yours to use under the MIT licence.
+
+[All six forms](https://github.com/rachel-rowanadvisory) · [Rowan Advisory](https://rowanadvisory.co.nz/)
