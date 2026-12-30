@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-NZ">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<title>Takeaways · Make a contribution graph for your GitHub profile</title>
+<meta name="description" content="Make a year-in-review calendar of what you took out. Download a static SVG and copy the Markdown for your GitHub profile README. No sign-in.">
+<meta name="author" content="Rachel McBride">
+<link rel="canonical" href="https://rachel-rowanadvisory.github.io/takeaways/">
+<meta property="og:title" content="Takeaways · Your other contribution graph">
+<meta property="og:description" content="A year, shown by what you took out. Make your own GitHub profile calendar.">
+<meta property="og:image" content="https://rowanadvisory.co.nz/read/takeaways/share.png">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:28px 24px 46px;max-width:990px;background:#fcfbf8;color:#261b26;font:16px/1.5 system-ui}a{color:#344590;text-underline-offset:4px}header,footer,.pair{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{font-size:14px}header{border-bottom:1px solid #c5bcae;padding-bottom:14px}footer{border-top:1px solid #c5bcae;padding-top:18px;margin-top:36px}h1,h2{font-family:Georgia,serif;letter-spacing:-.045em;line-height:1.05}h1{font-size:clamp(40px,6vw,64px);margin:32px 0 12px}h1 span{color:#ff5a36}h2{font-size:29px;margin:0 0 16px}p{margin:0 0 15px}figure{margin:24px 0 26px}figure img{display:block;width:100%}figcaption,.hint{font-size:14px;color:#5e555c}figcaption{margin-top:7px}main{display:grid;grid-template-columns:1fr 1fr;gap:44px}section{min-width:0;border-top:1px solid #c5bcae;padding-top:20px}label{display:block;font-weight:650}input,textarea,button{font:inherit;border-radius:4px;color:inherit}input,textarea{width:100%;border:1px solid #9c9294;padding:8px 11px;margin:6px 0 10px;background:white}textarea{font:15px/1.5 monospace;resize:vertical}button{font-weight:600;font-size:15px;cursor:pointer;background:#2b1b2e;color:white;border:1px solid #2b1b2e;padding:9px 15px}button:disabled{opacity:.52;cursor:default}.plain{background:transparent;color:#2b1b2e;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:3px}button:focus-visible,a:focus-visible{outline:3px solid #3c4ea0;outline-offset:3px}ol{padding-left:22px;margin:0}li{margin-bottom:12px}li button{margin:5px 0}code{overflow-wrap:anywhere}#notice{color:#982718;font-weight:600}#notice:empty{display:none}#copyStatus{margin-left:8px;font-size:14px}#preview[hidden]{display:none}
+@media(max-width:720px){body{padding:18px 16px}main{display:block}section{margin:20px 0}h1{margin-top:20px}figure{margin:15px 0}header{font-size:13px}}
+</style>
+<header><strong>Takeaways　/　Rowan Studio</strong><a href="https://rowanadvisory.co.nz/read/takeaways/">See Rachel’s year ↗</a></header>
+<h1>Your other contribution graph<span>.</span></h1>
+<p>What did you take out this year? A meeting, a feature, a sentence you loved. Punch a hole for each edit.</p>
+<figure><img id="preview" alt="Preview of your calendar"><figcaption id="status" aria-live="polite"></figcaption><p id="notice" role="alert"></p></figure>
+<main>
+<section>
+<div class="pair"><h2>Make yours</h2><button class="plain" id="reset">Clear example</button></div>
+<div class="pair"><label for="dates">One date per edit</label><button class="plain" id="today">+ Today</button></div>
+<p class="hint" id="format">Use YYYY-MM-DD, one per line, all in the same year. Repeat a date to make the hole bigger.</p>
+<textarea id="dates" rows="5" spellcheck="false" autocomplete="off" aria-describedby="format" placeholder="2026-10-17"></textarea>
+<label for="quote">One line to show publicly (optional)</label>
+<input id="quote" maxlength="42" autocomplete="off" placeholder="I took the meeting out.">
+<p class="hint">The graph is made in this browser. This page doesn’t send or save your entries. Anyone who sees the SVG can read the line and infer dates from the holes. Leave out private details.</p>
+</section>
+<section>
+<h2>Put it on GitHub</h2>
+<ol><li><button id="download" disabled>Download takeaways.svg</button></li>
+<li>Upload the file beside <code>README.md</code> in your public profile repository. Its name matches your GitHub username. Keep the filename <code>takeaways.svg</code>.</li>
+<li><label for="markdown">Paste this into your README</label><textarea id="markdown" rows="3" readonly></textarea><button id="copy" disabled>Copy Markdown</button><span id="copyStatus" role="status"></span></li>
+<li>Preview and commit. To update the graph, replace the SVG in the same place.</li></ol>
+<a href="https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme">Set up a profile README ↗</a>
+</section></main>
+<footer><a href="https://github.com/rachel-rowanadvisory">Rachel McBride</a><a href="https://github.com/rachel-rowanadvisory/takeaways">Get the code ↗</a><a href="https://rowanadvisory.co.nz/">Rowan Advisory ↗</a></footer>
+<script src="graph.js"></script><script src="maker.js"></script></html>
